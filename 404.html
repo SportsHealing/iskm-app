@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <title>ISKM</title>
+    <meta name="robots" content="noindex" />
+    <script>
+      // GitHub Pages shows this page for any address that is not a real file, such as /timetable.
+      // Send the address on to the app, which opens the right screen (see public/index.html).
+      (function () {
+        var base = /\.github\.io$/.test(location.hostname) || location.hostname === '127.0.0.1'
+          ? '/' + location.pathname.split('/')[1] + '/' : '/';
+        if (location.pathname.indexOf(base + 'preview/') === 0) base += 'preview/';
+        var rest = location.pathname.slice(base.length) + location.search + location.hash;
+        location.replace(base + '?go=' + encodeURIComponent(rest));
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

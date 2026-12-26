@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ISKM preview</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="application-name" content="ISKM preview" />
+    <meta name="description" content="Imperial Sports Knee Meeting 2027. Timetable, speakers, voting and recordings." />
+    <meta name="theme-color" content="#2F9BD9" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="ISKM preview" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="/iskm-app/preview/manifest.webmanifest" />
+    <link rel="icon" href="/iskm-app/preview/icons/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/iskm-app/preview/icons/apple-touch-icon.png" />
+    <style>
+      html, body { height: 100%; background: #F4F9FD; overscroll-behavior-y: none; }
+      body { margin: 0; overflow: hidden; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+    <script>
+      // A direct link such as /timetable arrives through 404.html as ?go=timetable.
+      // Put the real address back before the app starts.
+      (function () {
+        var go = new URLSearchParams(location.search).get('go');
+        if (go !== null) history.replaceState(null, '', '/iskm-app/preview/' + go.replace(/^\/+/, ''));
+      })();
+    </script>
+  <link rel="icon" href="/iskm-app/preview/favicon.ico"/></head>
+  <body>
+    <noscript>You need to turn on JavaScript to use this app.</noscript>
+    <div id="root"></div>
+  <script src="/iskm-app/preview/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/iskm-app/preview/_expo/static/js/web/__common-65fb4e8cb62f7761771b969daf2136b9.js" defer></script><script src="/iskm-app/preview/_expo/static/js/web/entry-218a84de8dc271c366523bf9047e962d.js" defer></script>
+</body>
+</html>
